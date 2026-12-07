@@ -1,2 +1,404 @@
-<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="立ったまま、足の動きで画面のメニューを操作する研究の概要です。"><meta name="theme-color" content="#f4f8f3"><meta name="generator" content="Astro v7.3.5"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><title>メニュー操作の研究 | 中野 剛</title><link rel="canonical" href="https://gonakano.com/research/foot-input/"><meta property="og:type" content="website"><meta property="og:site_name" content="中野 剛 ポートフォリオ"><meta property="og:locale" content="ja_JP"><meta property="og:title" content="メニュー操作の研究 | 中野 剛"><meta property="og:description" content="立ったまま、足の動きで画面のメニューを操作する研究の概要です。"><meta property="og:url" content="https://gonakano.com/research/foot-input/"><meta property="og:image" content="https://gonakano.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="UI/UX・HCI・XR 人の動きに合わせた操作と体験の設計"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="メニュー操作の研究 | 中野 剛"><meta name="twitter:description" content="立ったまま、足の動きで画面のメニューを操作する研究の概要です。"><meta name="twitter:image" content="https://gonakano.com/og-image.png"><meta name="twitter:image:alt" content="UI/UX・HCI・XR 人の動きに合わせた操作と体験の設計"><link rel="stylesheet" href="/_astro/BaseLayout.BDi0tnvh.css"><style>.detail-grid[data-astro-cid-mfjvk7ef]{grid-template-columns:260px minmax(0,720px);justify-content:space-between;gap:40px;display:grid}aside[data-astro-cid-mfjvk7ef]{align-self:start;padding:22px;position:sticky;top:100px}aside[data-astro-cid-mfjvk7ef] strong[data-astro-cid-mfjvk7ef]{color:var(--primary-strong);font-size:1.25rem}aside[data-astro-cid-mfjvk7ef] p[data-astro-cid-mfjvk7ef]:last-child{color:var(--muted)}.method-grid[data-astro-cid-mfjvk7ef]{grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 36px;display:grid}.method-grid[data-astro-cid-mfjvk7ef] article[data-astro-cid-mfjvk7ef]{background:var(--surface-soft);border:1px solid var(--line);border-radius:14px;padding:16px}.method-grid[data-astro-cid-mfjvk7ef] span[data-astro-cid-mfjvk7ef]{color:var(--primary);font:800 .8rem ui-monospace,monospace}.method-grid[data-astro-cid-mfjvk7ef] h3[data-astro-cid-mfjvk7ef]{margin:12px 0 6px;font-size:1.1rem}.method-grid[data-astro-cid-mfjvk7ef] p[data-astro-cid-mfjvk7ef]{margin:0;font-size:.9rem}@media (width<=840px){.detail-grid[data-astro-cid-mfjvk7ef]{grid-template-columns:1fr;gap:24px}aside[data-astro-cid-mfjvk7ef]{position:static}.method-grid[data-astro-cid-mfjvk7ef]{grid-template-columns:1fr}}
-</style></head><body><a class="skip-link" href="#main-content">本文へ移動</a><header class="site-header" data-astro-cid-nen7h5rs><div class="container header-inner" data-astro-cid-nen7h5rs><a class="brand" href="/" aria-label="中野剛 ポートフォリオ ホーム" data-astro-cid-nen7h5rs><span class="brand-mark" aria-hidden="true" data-astro-cid-nen7h5rs>N</span><span data-astro-cid-nen7h5rs>中野 剛</span></a><nav aria-label="メインナビゲーション" data-astro-cid-nen7h5rs><ul data-astro-cid-nen7h5rs><li data-astro-cid-nen7h5rs><a href="/research/" aria-current="true" data-astro-cid-nen7h5rs>研究</a></li><li data-astro-cid-nen7h5rs><a href="/projects/" data-astro-cid-nen7h5rs>制作物</a></li><li data-astro-cid-nen7h5rs><a href="/experience/" data-astro-cid-nen7h5rs>経験</a></li><li data-astro-cid-nen7h5rs><a href="/about/" data-astro-cid-nen7h5rs>プロフィール</a></li></ul></nav><a class="github-link" href="https://github.com/GoNakano" target="_blank" rel="noreferrer" data-astro-cid-nen7h5rs>GitHub <span aria-hidden="true" data-astro-cid-nen7h5rs>↗</span></a></div></header><main id="main-content"><section class="page-hero" data-astro-cid-mfjvk7ef><div class="container" data-astro-cid-mfjvk7ef><p class="eyebrow" data-astro-cid-mfjvk7ef>研究内容</p><h1 data-astro-cid-mfjvk7ef>立ったままのメニュー操作</h1><p class="lead" data-astro-cid-mfjvk7ef>立った状態で、正面の画面を見ながら足の動きでメニューを操作する方法を研究しています。</p></div></section><section class="section" data-astro-cid-mfjvk7ef><div class="container detail-grid" data-astro-cid-mfjvk7ef><aside class="card" data-astro-cid-mfjvk7ef><p class="eyebrow" data-astro-cid-mfjvk7ef>進捗</p><strong data-astro-cid-mfjvk7ef>進行中</strong><p data-astro-cid-mfjvk7ef>実装や実験条件には未確定の点があるため、研究の目的と本人の役割を紹介しています。</p></aside><div class="prose" data-astro-cid-mfjvk7ef><h2 data-astro-cid-mfjvk7ef>研究の問い</h2><p data-astro-cid-mfjvk7ef>正面の画面を見たまま、足でメニューを使いやすく操作できるか。使いやすさや誤操作の起きにくさに着目しています。</p><h2 data-astro-cid-mfjvk7ef>自分の担当</h2><ul data-astro-cid-mfjvk7ef><li data-astro-cid-mfjvk7ef>研究の背景と関連研究の整理</li><li data-astro-cid-mfjvk7ef>実験設計の検討と未確定事項の整理</li><li data-astro-cid-mfjvk7ef>倫理申請書類と論文草案の準備</li><li data-astro-cid-mfjvk7ef>研究発表用スライドの作成</li></ul><h2 data-astro-cid-mfjvk7ef>公開範囲</h2><p data-astro-cid-mfjvk7ef>本研究は進行中です。正式な実験条件、未発表の結果、共同研究者が担当する実装の詳細は、確認なく公開しません。</p></div></div></section></main><footer class="site-footer" data-astro-cid-jo6i4kqk><div class="container footer-inner" data-astro-cid-jo6i4kqk><div data-astro-cid-jo6i4kqk><p class="footer-name" data-astro-cid-jo6i4kqk>中野 剛</p><p data-astro-cid-jo6i4kqk>研究・開発・学びの現在地をまとめています。</p></div><a href="https://github.com/GoNakano" target="_blank" rel="noreferrer" data-astro-cid-jo6i4kqk>GitHubを見る <span aria-hidden="true" data-astro-cid-jo6i4kqk>↗</span></a></div></footer></body></html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="立ったまま、足の動きで画面のメニューを操作する研究の概要です。"><meta name="theme-color" content="#f4f8f3"><meta name="generator" content="Astro v7.3.5"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><title>メニュー操作の研究 | 中野 剛</title><link rel="canonical" href="https://gonakano.com/research/foot-input/"><meta property="og:type" content="website"><meta property="og:site_name" content="中野 剛 ポートフォリオ"><meta property="og:locale" content="ja_JP"><meta property="og:title" content="メニュー操作の研究 | 中野 剛"><meta property="og:description" content="立ったまま、足の動きで画面のメニューを操作する研究の概要です。"><meta property="og:url" content="https://gonakano.com/research/foot-input/"><meta property="og:image" content="https://gonakano.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="UI/UX・HCI・XR 人の動きに合わせた操作と体験の設計"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="メニュー操作の研究 | 中野 剛"><meta name="twitter:description" content="立ったまま、足の動きで画面のメニューを操作する研究の概要です。"><meta name="twitter:image" content="https://gonakano.com/og-image.png"><meta name="twitter:image:alt" content="UI/UX・HCI・XR 人の動きに合わせた操作と体験の設計"><link rel="stylesheet" href="/_astro/BaseLayout.BDi0tnvh.css"><link rel="stylesheet" href="/_astro/foot-input.Udz0oGSV.css"></head><body><a class="skip-link" href="#main-content">本文へ移動</a><header class="site-header" data-astro-cid-nen7h5rs><div class="container header-inner" data-astro-cid-nen7h5rs><a class="brand" href="/" aria-label="中野剛 ポートフォリオ ホーム" data-astro-cid-nen7h5rs><span class="brand-mark" aria-hidden="true" data-astro-cid-nen7h5rs>N</span><span data-astro-cid-nen7h5rs>中野 剛</span></a><nav aria-label="メインナビゲーション" data-astro-cid-nen7h5rs><ul data-astro-cid-nen7h5rs><li data-astro-cid-nen7h5rs><a href="/research/" aria-current="true" data-astro-cid-nen7h5rs>研究</a></li><li data-astro-cid-nen7h5rs><a href="/projects/" data-astro-cid-nen7h5rs>制作物</a></li><li data-astro-cid-nen7h5rs><a href="/experience/" data-astro-cid-nen7h5rs>経験</a></li><li data-astro-cid-nen7h5rs><a href="/about/" data-astro-cid-nen7h5rs>プロフィール</a></li></ul></nav><a class="github-link" href="https://github.com/GoNakano" target="_blank" rel="noreferrer" data-astro-cid-nen7h5rs>GitHub <span aria-hidden="true" data-astro-cid-nen7h5rs>↗</span></a></div></header><main id="main-content"><section class="page-hero" data-astro-cid-mfjvk7ef><div class="container" data-astro-cid-mfjvk7ef><p class="eyebrow" data-astro-cid-mfjvk7ef>研究内容</p><h1 data-astro-cid-mfjvk7ef>立ったままのメニュー操作</h1><p class="lead" data-astro-cid-mfjvk7ef>立った状態で、正面の画面を見ながら足の動きでメニューを操作する方法を研究しています。</p></div></section><section class="section" data-astro-cid-mfjvk7ef><div class="container detail-grid" data-astro-cid-mfjvk7ef><aside class="card" data-astro-cid-mfjvk7ef><p class="eyebrow" data-astro-cid-mfjvk7ef>進捗</p><strong data-astro-cid-mfjvk7ef>進行中</strong><p data-astro-cid-mfjvk7ef>実装や実験条件には未確定の点があるため、研究の目的と本人の役割を紹介しています。</p></aside><div class="prose" data-astro-cid-mfjvk7ef><h2 data-astro-cid-mfjvk7ef>研究の問い</h2><p data-astro-cid-mfjvk7ef>正面の画面を見たまま、足でメニューを使いやすく操作できるか。使いやすさや誤操作の起きにくさに着目しています。</p><h2 data-astro-cid-mfjvk7ef>自分の担当</h2><ul data-astro-cid-mfjvk7ef><li data-astro-cid-mfjvk7ef>研究の背景と関連研究の整理</li><li data-astro-cid-mfjvk7ef>実験設計の検討と未確定事項の整理</li><li data-astro-cid-mfjvk7ef>倫理申請書類と論文草案の準備</li><li data-astro-cid-mfjvk7ef>研究発表用スライドの作成</li></ul><h2 data-astro-cid-mfjvk7ef>公開範囲</h2><p data-astro-cid-mfjvk7ef>本研究は進行中です。正式な実験条件、未発表の結果、共同研究者が担当する実装の詳細は、確認なく公開しません。</p></div></div></section><section class="section try-section" aria-labelledby="try" data-astro-cid-mfjvk7ef><div class="container try-grid" data-astro-cid-mfjvk7ef><div data-astro-cid-mfjvk7ef><h2 id="try" data-astro-cid-mfjvk7ef>研究の考え方を試す</h2><p data-astro-cid-mfjvk7ef>研究では、足の傾きのような連続的な入力の大きさを、メニューが流れる速さに変えて操作します。遠くの項目へ速く移動することと、目標の近くで細かく止めることは両立しにくく、入力の大きさと速さの対応をどう曲げるか（指数p）でそのバランスが変わります。</p><p data-astro-cid-mfjvk7ef>下のデモは、この考え方を試すためのWeb用の簡易版で、設定値は研究とは別です。マウスやスマホの傾きでメニューを動かし、目標の項目に合わせて少しの間とどまってください。指数pを変えると、同じ大きさの入力でも動き方が変わります。</p></div><div class="mc" data-menu-challenge data-astro-cid-mme7gw67><div class="mc-scenes" role="group" aria-label="場面" data-astro-cid-mme7gw67><button type="button" data-scene="cook" aria-pressed="true" data-astro-cid-mme7gw67>料理中</button><button type="button" data-scene="carry" aria-pressed="false" data-astro-cid-mme7gw67>荷物を持っている</button><button type="button" data-scene="talk" aria-pressed="false" data-astro-cid-mme7gw67>発表中</button></div><p class="mc-why" data-why data-astro-cid-mme7gw67></p><p class="mc-task" id="mc-task" data-astro-cid-mme7gw67>「<strong data-target data-astro-cid-mme7gw67></strong>」に合わせて、少しの間とどまってください</p><p class="mc-guide" data-astro-cid-mme7gw67><span class="mc-hint-pointer" data-astro-cid-mme7gw67>右の操作パッドの上でマウスを上下に動かすと、中央からの距離に応じてメニューが流れます。</span><span class="mc-hint-touch" data-astro-cid-mme7gw67>右の操作パッドを指で上下になぞると、中央からの距離に応じてメニューが流れます。</span><span class="mc-hint-tilt" data-astro-cid-mme7gw67>「傾きで操作」を押すと、スマホを前後に傾けて操作できます。</span></p><div class="mc-body" data-astro-cid-mme7gw67><div class="mc-stage" data-astro-cid-mme7gw67><ul class="mc-list" role="listbox" tabindex="0" aria-label="メニュー" aria-describedby="mc-task mc-keys" data-list data-astro-cid-mme7gw67></ul></div><div class="mc-side" data-astro-cid-mme7gw67><div class="mc-pad" data-pad aria-hidden="true" data-astro-cid-mme7gw67><span class="mc-pad-label mc-pad-up" data-astro-cid-mme7gw67>上へ</span><span class="mc-pad-dead" data-astro-cid-mme7gw67></span><span class="mc-pad-knob" data-knob data-astro-cid-mme7gw67></span><span class="mc-pad-label mc-pad-down" data-astro-cid-mme7gw67>下へ</span></div><svg class="mc-graph" viewBox="0 0 120 100" role="img" data-graph data-astro-cid-mme7gw67><rect class="mc-graph-dead" x="0" y="0" width="9.6" height="90" data-astro-cid-mme7gw67></rect><path class="mc-graph-axis" d="M0 90 H120 M0 0 V90" data-astro-cid-mme7gw67></path><path class="mc-graph-curve" data-curve d="" data-astro-cid-mme7gw67></path><circle class="mc-graph-dot" r="3.5" data-dot cx="0" cy="90" data-astro-cid-mme7gw67></circle><text x="118" y="84" text-anchor="end" data-astro-cid-mme7gw67>入力の大きさ</text><text x="13" y="11" data-astro-cid-mme7gw67>速さ</text></svg></div></div><div class="mc-controls" data-astro-cid-mme7gw67><label class="mc-exp" data-astro-cid-mme7gw67><span data-astro-cid-mme7gw67>指数 p <b data-exp-out data-astro-cid-mme7gw67>1.0</b></span><input type="range" min="0.3" max="3" step="0.1" value="1" data-exp data-astro-cid-mme7gw67></label><div class="mc-actions" data-astro-cid-mme7gw67><button type="button" data-tilt hidden data-astro-cid-mme7gw67>傾きで操作</button><button type="button" data-zero hidden data-astro-cid-mme7gw67>今の角度を基準にする</button><button type="button" data-retry data-astro-cid-mme7gw67>やり直す</button></div></div><p class="mc-result" data-result role="status" data-astro-cid-mme7gw67></p><p class="mc-meta" data-astro-cid-mme7gw67><span data-astro-cid-mme7gw67>位置 <b data-pos data-astro-cid-mme7gw67>1 / 20</b></span><span data-astro-cid-mme7gw67>速さ <b data-speed data-astro-cid-mme7gw67>0.0</b>項目/秒</span><span data-astro-cid-mme7gw67>通り過ぎた回数 <b data-over data-astro-cid-mme7gw67>0</b>回</span><span data-astro-cid-mme7gw67>経過時間 <b data-time data-astro-cid-mme7gw67>—</b></span></p><p class="mc-note" data-astro-cid-mme7gw67><span id="mc-keys" data-astro-cid-mme7gw67>PCでは、メニューをクリックするかTabキーで選んだ状態で、上下の矢印キーでも動かせます（短く押すと1項目、押し続けると流れます）。</span>入力を速さに変える仕組みと操作のルールは中野が決め、コードの作成には生成AIを使いました。</p></div><script>(function(){const scenes = [{"id":"cook","label":"料理中","why":"手がぬれていて、画面にさわれません。レシピの途中の手順まで進めたい場面です。","start":0,"target":14,"items":["材料を量る","野菜を洗う","玉ねぎを切る","にんじんを切る","肉を切る","下味をつける","鍋を温める","油をひく","玉ねぎを炒める","肉を炒める","にんじんを入れる","水を入れる","あくを取る","弱火で煮る","ルウを溶かす","とろみをつける","味を見る","火を止める","器に盛る","片付ける"]},{"id":"carry","label":"荷物を持っている","why":"両手で箱を抱えていて、手が離せません。届け先の部屋を選びたい場面です。","start":0,"target":17,"items":["101 受付","102 会議室A","103 会議室B","104 倉庫","201 研究室1","202 研究室2","203 研究室3","204 実験室","205 ゼミ室","301 図書室","302 資料室","303 談話室","304 講義室A","305 講義室B","401 事務室","402 応接室","403 教員室1","404 教員室2","405 教員室3","406 機械室"]},{"id":"talk","label":"発表中","why":"マイクと資料で両手がふさがっています。話に合わせて前のスライドへ戻りたい場面です。","start":15,"target":3,"items":["1 タイトル","2 背景","3 問題","4 関連研究","5 目的","6 方針","7 システム","8 画面","9 操作","10 実験","11 参加者","12 手順","13 指標","14 結果1","15 結果2","16 考察","17 限界","18 まとめ","19 今後","20 謝辞"]}];
+
+  // define:vars で埋め込むため、このスクリプトは型注釈なしで書く。設定値はデモ用（研究の値とは別）
+  const VISIBLE = 7; // 一度に見える項目の数
+  const DEAD = 0.08; // 不感帯（入力の大きさがこれ以下なら動かない）
+  const VMAX = 5; // 最大の速さ（項目/秒）
+  const DWELL = 0.8; // 目標の上にとどまると決定するまでの秒数
+  const PHONE_RANGE = 20; // スマホをこの角度だけ傾けると、入力が最大になる
+  const KEY_INPUT = 0.7; // 矢印キーを押し続けたときの入力の大きさ
+  const NO_TILT = 'スマホの傾きを読み取れませんでした。操作パッドをなぞって操作できます。';
+  const PORTRAIT_ONLY = '傾き操作は、スマホを縦向きにすると使えます。';
+
+  // 入力 u（−1〜1）から速さ（項目/秒）へ。不感帯の外側を0〜1に伸ばし、指数pで曲げる
+  const speedOf = (u, p) => {
+    const a = Math.abs(u);
+    if (a <= DEAD) return 0;
+    const n = Math.min(1, (a - DEAD) / (1 - DEAD));
+    return Math.sign(u) * VMAX * Math.pow(n, p);
+  };
+
+  document.querySelectorAll('[data-menu-challenge]').forEach((root) => {
+    const list = root.querySelector('[data-list]');
+    const pad = root.querySelector('[data-pad]');
+    const knob = root.querySelector('[data-knob]');
+    const graph = root.querySelector('[data-graph]');
+    const curve = root.querySelector('[data-curve]');
+    const dot = root.querySelector('[data-dot]');
+    const why = root.querySelector('[data-why]');
+    const targetOut = root.querySelector('[data-target]');
+    const result = root.querySelector('[data-result]');
+    const posOut = root.querySelector('[data-pos]');
+    const speedOut = root.querySelector('[data-speed]');
+    const overOut = root.querySelector('[data-over]');
+    const timeOut = root.querySelector('[data-time]');
+    const expInput = root.querySelector('[data-exp]');
+    const expOut = root.querySelector('[data-exp-out]');
+    const sceneButtons = [...root.querySelectorAll('[data-scene]')];
+    const tiltButton = root.querySelector('[data-tilt]');
+    const zeroButton = root.querySelector('[data-zero]');
+    const portraitQuery = matchMedia('(orientation: portrait)');
+
+    let scene = scenes[0];
+    let items = []; // 場面の項目ごとの要素（読み上げが項目を追えるよう、項目ごとに固有の要素を持つ）
+    let p = 1;
+    let u = 0; // 入力（上が −、下が +。+ でメニューの下の方へ進む）
+    let pos = 0; // メニュー上の連続的な位置
+    let current = 0;
+    let side = 0; // 目標より前（−1）か後ろ（+1）か
+    let dwell = 0;
+    let over = 0;
+    let started = false;
+    let elapsed = 0; // 試行の経過時間（画面に見えて動いている間の実時間）
+    let done = false;
+    let running = false;
+    let last = 0;
+    let visible = true;
+    const heldKeys = new Set(); // 押している矢印キー（キー名ごと）
+    let padPointer = null; // 操作パッドを操作中のポインター（最初の1本だけ）
+    let tiltOn = false;
+    let tiltPending = false;
+    let tiltZero = null;
+    let lastBeta = null;
+    let tiltTimer = 0;
+    let tiltAttempt = 0;
+    let shownTop = -1;
+    let shownCurrent = -1;
+
+    const tiltActive = () => tiltOn || tiltPending;
+    const isPortrait = () => portraitQuery.matches;
+    const keyDir = () => {
+      let d = 0;
+      for (const k of heldKeys) d += k === 'ArrowUp' || k === 'ArrowLeft' ? -1 : 1;
+      return Math.sign(d);
+    };
+
+    function drawCurve() {
+      let d = `M0 90 L${(DEAD * 120).toFixed(1)} 90 `;
+      for (let i = 0; i <= 60; i++) {
+        const a = DEAD + ((1 - DEAD) * i) / 60;
+        const v = Math.abs(speedOf(a + 1e-9, p));
+        d += `L${(a * 120).toFixed(1)} ${(90 - (v / VMAX) * 86).toFixed(1)} `;
+      }
+      curve.setAttribute('d', d);
+      const shape = p < 1 ? '小さな入力でも速く動く' : p > 1 ? '小さな入力ではゆっくり動く' : '入力の大きさに比例して速くなる';
+      graph.setAttribute('aria-label', `指数p ${p.toFixed(1)}のときの、入力の大きさとメニューが動く速さの関係。${shape}形です。`);
+    }
+
+    function showInput() {
+      const shownU = done ? 0 : u;
+      const v = speedOf(shownU, p);
+      knob.style.top = `calc(50% + ${shownU.toFixed(3)} * (50% - 2.1rem))`;
+      dot.setAttribute('cx', (Math.min(1, Math.abs(shownU)) * 120).toFixed(1));
+      dot.setAttribute('cy', (90 - (Math.abs(v) / VMAX) * 86).toFixed(1));
+      return v;
+    }
+
+    function buildList() {
+      list.textContent = '';
+      items = scene.items.map((text, i) => {
+        const li = document.createElement('li');
+        li.id = `mc-${scene.id}-${i}`;
+        li.setAttribute('role', 'option');
+        li.setAttribute('aria-selected', 'false');
+        li.hidden = true;
+        const label = document.createElement('span');
+        label.textContent = text;
+        const bar = document.createElement('span');
+        bar.className = 'mc-dwell';
+        li.append(label, bar);
+        list.appendChild(li);
+        return li;
+      });
+      shownTop = -1;
+      shownCurrent = -1;
+    }
+
+    function render(force = false) {
+      const top = Math.max(0, Math.min(scene.items.length - VISIBLE, current - Math.floor(VISIBLE / 2)));
+      if (force || top !== shownTop) {
+        items.forEach((li, i) => { li.hidden = i < top || i >= top + VISIBLE; });
+        shownTop = top;
+      }
+      if (force || current !== shownCurrent) {
+        items.forEach((li, i) => {
+          li.classList.toggle('is-current', i === current);
+          li.classList.toggle('is-target', i === scene.target);
+          li.setAttribute('aria-selected', String(done && i === scene.target));
+        });
+        list.setAttribute('aria-activedescendant', items[current].id);
+        posOut.textContent = `${current + 1} / ${scene.items.length}`;
+        shownCurrent = current;
+      }
+      const bar = items[scene.target].lastChild;
+      const fill = done ? 1 : current === scene.target ? Math.min(1, dwell / DWELL) : 0;
+      bar.style.transform = `scaleX(${fill})`;
+    }
+
+    const showTime = () => { timeOut.textContent = started ? `${elapsed.toFixed(1)}秒` : '—'; };
+
+    // 位置を動かしたあとの共通処理（通り過ぎた回数・決定の判定）
+    function afterMove(dt) {
+      current = Math.round(pos);
+      const t = scene.target;
+      if (current !== t) {
+        const next = Math.sign(current - t);
+        if (side !== 0 && next !== side) over += 1; // 目標をはさんで反対側へ抜けたら1回
+        side = next;
+        dwell = 0;
+      } else if (started) {
+        dwell += dt;
+        if (dwell >= DWELL) finish();
+      }
+      render();
+    }
+
+    function step(realDt) {
+      if (done) return;
+      const dt = Math.min(0.05, realDt); // 動かす量はフレーム落ちで飛ばないよう上限を付ける
+      const kd = keyDir();
+      if (kd) u = kd * KEY_INPUT;
+      const v = showInput();
+      if (v !== 0) started = true;
+      if (started) elapsed += realDt; // 経過時間は実時間で数える
+      pos = Math.max(0, Math.min(scene.items.length - 1, pos + v * dt));
+      afterMove(Math.min(realDt, 0.25));
+      speedOut.textContent = Math.abs(done ? 0 : v).toFixed(1);
+      overOut.textContent = String(over);
+      showTime();
+    }
+
+    function finish() {
+      done = true;
+      u = 0;
+      showInput();
+      speedOut.textContent = '0.0';
+      result.textContent = `${elapsed.toFixed(1)}秒で選べました（通り過ぎた回数 ${over}回）。指数pを変えて、同じ目標で比べてみてください。`;
+      root.classList.add('is-done');
+      render(true);
+    }
+
+    function frame(now) {
+      if (!running || !visible || document.hidden || done) { running = false; return; }
+      const realDt = Math.max(0, Math.min(1, (now - last) / 1000 || 0));
+      last = now;
+      step(realDt);
+      const active = !done && (u !== 0 || heldKeys.size > 0 || padPointer !== null || tiltOn || started);
+      if (!active) { running = false; return; }
+      requestAnimationFrame(frame);
+    }
+
+    function start() {
+      if (running || !visible || document.hidden || done) return;
+      running = true;
+      last = performance.now();
+      requestAnimationFrame(frame);
+    }
+
+    function setU(value) {
+      u = done ? 0 : Math.max(-1, Math.min(1, value));
+      showInput();
+      start();
+    }
+
+    // マウス・指・キーの入力を解除する。keepTilt なら傾き操作は続け、今の角度を基準にし直す
+    function releaseInput(keepTilt = false) {
+      heldKeys.clear();
+      if (padPointer !== null && pad.hasPointerCapture?.(padPointer)) pad.releasePointerCapture(padPointer);
+      padPointer = null;
+      if (keepTilt && tiltOn) {
+        if (lastBeta !== null) tiltZero = lastBeta;
+      } else if (tiltActive()) {
+        stopTilt();
+      }
+      u = 0;
+      showInput();
+    }
+
+    function reset(next, note) {
+      releaseInput(true); // やり直し・指数の変更・場面の切り替えでは、傾き操作は続ける
+      if (next !== scene || items.length === 0) { scene = next; buildList(); }
+      pos = scene.start;
+      current = scene.start;
+      side = Math.sign(scene.start - scene.target);
+      dwell = 0;
+      over = 0;
+      started = false;
+      elapsed = 0;
+      done = false;
+      root.classList.remove('is-done');
+      why.textContent = scene.why;
+      targetOut.textContent = scene.items[scene.target];
+      result.textContent = note ?? '';
+      speedOut.textContent = '0.0';
+      overOut.textContent = '0';
+      showTime();
+      render(true);
+      if (tiltOn) start();
+    }
+
+    // 操作パッド：中央からの距離が入力の大きさ（上が −、下が +）
+    const uFromPad = (clientY) => {
+      const r = pad.getBoundingClientRect();
+      return ((clientY - r.top) / r.height) * 2 - 1;
+    };
+    const inPad = (e) => {
+      const r = pad.getBoundingClientRect();
+      return e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+    };
+    const padStop = (e) => {
+      if (padPointer === null || (e && e.pointerId !== padPointer)) return;
+      if (pad.hasPointerCapture?.(padPointer)) pad.releasePointerCapture(padPointer);
+      padPointer = null;
+      setU(0);
+    };
+    pad.addEventListener('pointerdown', (e) => {
+      if (tiltActive() || (padPointer !== null && padPointer !== e.pointerId)) return;
+      padPointer = e.pointerId;
+      if (e.pointerType !== 'mouse') pad.setPointerCapture(e.pointerId);
+      setU(uFromPad(e.clientY));
+    });
+    pad.addEventListener('pointermove', (e) => {
+      if (tiltActive()) return;
+      if (padPointer === null && e.pointerType === 'mouse') padPointer = e.pointerId; // マウスはパッドの上にあれば受け付ける
+      if (e.pointerId !== padPointer) return;
+      if (!inPad(e)) {
+        if (e.pointerType === 'mouse') padStop(e);
+        else setU(0); // 指は外へ出たら止め、パッドへ戻れば続けられる
+        return;
+      }
+      setU(uFromPad(e.clientY));
+    });
+    pad.addEventListener('pointerup', (e) => { if (e.pointerType !== 'mouse') padStop(e); });
+    pad.addEventListener('pointercancel', padStop);
+    pad.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') padStop(e); });
+    pad.addEventListener('lostpointercapture', padStop);
+
+    // キー（一覧にフォーカスがあるとき）：短く押すと1項目、押し続けると流れる
+    const isArrow = (k) => k === 'ArrowUp' || k === 'ArrowDown' || k === 'ArrowLeft' || k === 'ArrowRight';
+    list.addEventListener('keydown', (e) => {
+      if (e.altKey || e.ctrlKey || e.metaKey || tiltActive() || !isArrow(e.key)) return;
+      e.preventDefault();
+      if (e.repeat || done) return;
+      heldKeys.add(e.key);
+      const dir = e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 1;
+      started = true;
+      pos = Math.max(0, Math.min(scene.items.length - 1, Math.round(pos) + dir));
+      afterMove(0);
+      showTime();
+      start();
+    });
+    list.addEventListener('keyup', (e) => {
+      if (!heldKeys.delete(e.key)) return;
+      if (heldKeys.size === 0) setU(0);
+    });
+    list.addEventListener('blur', () => { if (heldKeys.size) { heldKeys.clear(); setU(0); } });
+
+    expInput.addEventListener('input', () => {
+      p = Number(expInput.value);
+      expOut.textContent = p.toFixed(1);
+      drawCurve();
+      showInput();
+    });
+    expInput.addEventListener('change', () => reset(scene, `指数pを${p.toFixed(1)}にしました。同じ目標でもう一度試せます。`));
+    root.querySelector('[data-retry]').addEventListener('click', () => reset(scene, `最初からやり直します。目標は「${scene.items[scene.target]}」です。`));
+    for (const b of sceneButtons) {
+      b.addEventListener('click', () => {
+        if (b.getAttribute('aria-pressed') === 'true') return;
+        for (const o of sceneButtons) o.setAttribute('aria-pressed', String(o === b));
+        const next = scenes.find((s) => s.id === b.dataset.scene);
+        reset(next, `「${b.textContent}」の場面に切り替えました。目標は「${next.items[next.target]}」です。`);
+      });
+    }
+
+    // スマホの傾き（縦向きだけ）。画面の上側を向こうへ倒すとメニューの下の方へ進む
+    const canTilt = typeof DeviceOrientationEvent !== 'undefined' && matchMedia('(pointer: coarse)').matches;
+    if (canTilt) { tiltButton.hidden = false; root.dataset.canTilt = ''; }
+
+    function onOrientation(e) {
+      if (e.beta == null || !isPortrait()) return;
+      lastBeta = e.beta;
+      if (tiltPending) {
+        if (!visible || document.hidden) { stopTilt(); return; }
+        tiltPending = false;
+        tiltOn = true;
+        tiltZero = e.beta;
+        window.clearTimeout(tiltTimer);
+        tiltButton.textContent = '傾き操作をやめる';
+        tiltButton.dataset.active = '';
+        zeroButton.hidden = false;
+        root.classList.add('is-tilt');
+        if (!done) result.textContent = ''; // 決定後の結果は消さない
+      }
+      if (!tiltOn || tiltZero === null) return;
+      setU((tiltZero - e.beta) / PHONE_RANGE);
+    }
+
+    function stopTilt(note = '') {
+      tiltAttempt += 1;
+      window.removeEventListener('deviceorientation', onOrientation);
+      window.clearTimeout(tiltTimer);
+      const wasOn = tiltOn;
+      tiltOn = false;
+      tiltPending = false;
+      tiltZero = null;
+      tiltButton.textContent = '傾きで操作';
+      delete tiltButton.dataset.active;
+      zeroButton.hidden = true;
+      root.classList.remove('is-tilt');
+      if (note) result.textContent = note;
+      if (wasOn) setU(0);
+    }
+
+    tiltButton.addEventListener('click', async () => {
+      if (tiltActive()) { stopTilt(); return; }
+      if (!isPortrait()) { result.textContent = PORTRAIT_ONLY; return; }
+      releaseInput();
+      const attempt = ++tiltAttempt;
+      tiltPending = true;
+      tiltButton.textContent = '傾きを確認中…';
+      const D = DeviceOrientationEvent;
+      let granted = true;
+      let failed = false;
+      try {
+        if (typeof D.requestPermission === 'function') granted = (await D.requestPermission()) === 'granted';
+      } catch {
+        failed = true;
+      }
+      if (attempt !== tiltAttempt || !tiltPending) return;
+      if (failed) { stopTilt(NO_TILT); return; }
+      if (!granted) { stopTilt('スマホの傾きを使う許可がありません。操作パッドをなぞって操作できます。'); return; }
+      if (!visible || document.hidden || !isPortrait()) { stopTilt(isPortrait() ? '' : PORTRAIT_ONLY); return; }
+      window.addEventListener('deviceorientation', onOrientation);
+      tiltTimer = window.setTimeout(() => { if (attempt === tiltAttempt && tiltPending) stopTilt(NO_TILT); }, 1500);
+    });
+    zeroButton.addEventListener('click', () => { if (tiltOn && lastBeta !== null) { tiltZero = lastBeta; setU(0); } });
+
+    // 回転・画面外・タブの切り替え・ウィンドウのフォーカス喪失では、傾きも含めてすべて止める
+    portraitQuery.addEventListener('change', () => {
+      const wasTilt = tiltActive();
+      releaseInput();
+      if (wasTilt && !isPortrait()) result.textContent = PORTRAIT_ONLY;
+    });
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      if (!visible) releaseInput();
+      else start();
+    }).observe(list);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) releaseInput();
+      else start();
+    });
+    // iPhoneの許可画面でもフォーカスが外れるため、開始待ちの傾き操作は止めない
+    window.addEventListener('blur', () => {
+      if (tiltOn) { releaseInput(); return; }
+      heldKeys.clear();
+      if (padPointer !== null) padStop({ pointerId: padPointer });
+      else if (!tiltPending) setU(0);
+    });
+
+    drawCurve();
+    showInput();
+    reset(scenes[0]);
+  });
+})();</script></div></section></main><footer class="site-footer" data-astro-cid-jo6i4kqk><div class="container footer-inner" data-astro-cid-jo6i4kqk><div data-astro-cid-jo6i4kqk><p class="footer-name" data-astro-cid-jo6i4kqk>中野 剛</p><p data-astro-cid-jo6i4kqk>研究・開発・学びの現在地をまとめています。</p></div><a href="https://github.com/GoNakano" target="_blank" rel="noreferrer" data-astro-cid-jo6i4kqk>GitHubを見る <span aria-hidden="true" data-astro-cid-jo6i4kqk>↗</span></a></div></footer></body></html>
